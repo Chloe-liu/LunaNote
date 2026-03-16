@@ -1,0 +1,50 @@
+﻿<prism:PrismApplication x:Class="LunaNote.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:prism="http://prismlibrary.com/"
+             xmlns:converters="clr-namespace:LunaNote.Converters"
+             xmlns:sys="clr-namespace:System;assembly=mscorlib">
+    <Application.Resources>
+        <ResourceDictionary>
+            <ResourceDictionary.MergedDictionaries>
+                <ResourceDictionary Source="pack://application:,,,/MaterialDesignThemes.Wpf;component/Themes/MaterialDesignTheme.Defaults.xaml" />
+                <ResourceDictionary Source="pack://application:,,,/MaterialDesignColors;component/Themes/Recommended/Primary/MaterialDesignColor.Blue.xaml" />
+                <ResourceDictionary Source="pack://application:,,,/MaterialDesignColors;component/Themes/Recommended/Accent/MaterialDesignColor.Lime.xaml" />
+                <ResourceDictionary Source="pack://application:,,,/MaterialDesignThemes.Wpf;component/Themes/MaterialDesignTheme.Light.xaml" />
+                <ResourceDictionary Source="Styles/ScrollBarStyles.xaml" />
+                <ResourceDictionary Source="Resources/Languages/Strings.zh-CN.xaml" />
+            </ResourceDictionary.MergedDictionaries>
+
+            <sys:Double x:Key="AppBaseFontSize">14</sys:Double>
+            <sys:Double x:Key="NotesFileManagerFontSize">14</sys:Double>
+            <sys:Double x:Key="NotesEditorFontSize">14</sys:Double>
+            <sys:Double x:Key="NotesPreviewFontSize">14</sys:Double>
+            <FontFamily x:Key="AppCjkFontFamily">Microsoft YaHei UI</FontFamily>
+            <FontFamily x:Key="MaterialDesignFont">{DynamicResource AppCjkFontFamily}</FontFamily>
+
+            <Style TargetType="{x:Type Window}">
+                <Setter Property="FontSize" Value="{DynamicResource AppBaseFontSize}" />
+                <Setter Property="FontFamily" Value="{DynamicResource AppCjkFontFamily}" />
+                <Setter Property="Icon" Value="pack://application:,,,/Assets/LunaNote.ico" />
+            </Style>
+
+            <Style TargetType="{x:Type UserControl}">
+                <Setter Property="FontSize" Value="{DynamicResource AppBaseFontSize}" />
+                <Setter Property="FontFamily" Value="{DynamicResource AppCjkFontFamily}" />
+            </Style>
+
+            <Style TargetType="{x:Type TextBlock}">
+                <Setter Property="FontSize" Value="{DynamicResource AppBaseFontSize}" />
+                <Setter Property="FontFamily" Value="{DynamicResource AppCjkFontFamily}" />
+            </Style>
+
+            <Style TargetType="{x:Type Control}">
+                <Setter Property="FontFamily" Value="{DynamicResource AppCjkFontFamily}" />
+            </Style>
+
+            <!-- Converters used across the app -->
+            <converters:BooleanToTextDecorationConverter x:Key="BooleanToTextDecorationConverter" />
+            <BooleanToVisibilityConverter x:Key="BooleanToVisibilityConverter" />
+        </ResourceDictionary>
+    </Application.Resources>
+</prism:PrismApplication>

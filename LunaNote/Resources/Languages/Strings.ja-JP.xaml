@@ -1,0 +1,158 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:sys="clr-namespace:System;assembly=mscorlib">
+    <sys:String x:Key="Main.Nav.Home">ホーム</sys:String>
+    <sys:String x:Key="Main.Nav.Tasks">タスク</sys:String>
+    <sys:String x:Key="Main.Nav.Notes">ノート</sys:String>
+    <sys:String x:Key="Main.Nav.Settings">設定</sys:String>
+    <sys:String x:Key="Main.Nav.About">このアプリについて</sys:String>
+    <sys:String x:Key="Main.Tooltip.Minimize">最小化</sys:String>
+    <sys:String x:Key="Main.Tooltip.MaxRestore">最大化/元に戻す</sys:String>
+    <sys:String x:Key="Main.Tooltip.Close">閉じる</sys:String>
+    <sys:String x:Key="Main.Greeting.DefaultUser">ユーザー</sys:String>
+    <sys:String x:Key="Main.Greeting.HelloFormat">Hi, {0}</sys:String>
+
+    <sys:String x:Key="Login.WindowTitle">LunaNote ログイン</sys:String>
+    <sys:String x:Key="Login.Tooltip.Close">閉じる</sys:String>
+    <sys:String x:Key="Login.WelcomeBack">おかえりなさい</sys:String>
+    <sys:String x:Key="Login.Hint.Username">ユーザー名</sys:String>
+    <sys:String x:Key="Login.Hint.Password">パスワード</sys:String>
+    <sys:String x:Key="Login.Button.Login">ログイン</sys:String>
+    <sys:String x:Key="Login.Button.Register">登録</sys:String>
+
+    <sys:String x:Key="Settings.Title">設定</sys:String>
+    <sys:String x:Key="Settings.Theme.Title">テーマ設定</sys:String>
+    <sys:String x:Key="Settings.Theme.Base">ベーステーマ</sys:String>
+    <sys:String x:Key="Settings.Theme.Light">ライト</sys:String>
+    <sys:String x:Key="Settings.Theme.Dark">ダーク</sys:String>
+    <sys:String x:Key="Settings.Theme.ToggleTooltip">ライト/ダークを切り替え</sys:String>
+    <sys:String x:Key="Settings.Theme.PrimaryColor">プライマリカラー</sys:String>
+    <sys:String x:Key="Settings.Theme.AccentColor">アクセントカラー</sys:String>
+    <sys:String x:Key="Settings.Display.Title">表示設定</sys:String>
+    <sys:String x:Key="Settings.Display.GlobalFont">全体フォントサイズ</sys:String>
+    <sys:String x:Key="Settings.Display.FileTreeFont">ファイルツリーフォントサイズ</sys:String>
+    <sys:String x:Key="Settings.Display.EditorFont">エディターフォントサイズ</sys:String>
+    <sys:String x:Key="Settings.Display.PreviewFont">プレビューフォントサイズ</sys:String>
+    <sys:String x:Key="Settings.Display.CurrentSizeFormat">現在のサイズ: {0}</sys:String>
+    <sys:String x:Key="Settings.Language.Title">言語設定</sys:String>
+    <sys:String x:Key="Settings.Language.Label">UI 言語</sys:String>
+    <sys:String x:Key="Language.Option.Zh">中国語（簡体字）</sys:String>
+    <sys:String x:Key="Language.Option.En">英語</sys:String>
+    <sys:String x:Key="Language.Option.Ja">日本語</sys:String>
+    <sys:String x:Key="Settings.Account.Title">アカウント</sys:String>
+    <sys:String x:Key="Settings.Account.Logout">ログアウト</sys:String>
+    <sys:String x:Key="Settings.Logout.ConfirmTitle">ログアウト</sys:String>
+    <sys:String x:Key="Settings.Logout.ConfirmMessage">現在のアカウントからログアウトしてログイン画面に戻りますか？</sys:String>
+    <sys:String x:Key="Settings.Logout.ConfirmButton">ログアウト</sys:String>
+
+    <sys:String x:Key="About.Title">このアプリについて</sys:String>
+    <sys:String x:Key="About.Version">バージョン 1.0.0</sys:String>
+    <sys:String x:Key="About.Description">Prism と Material Design を使用した、MVVM アーキテクチャのモダンな WPF アプリです。</sys:String>
+    <sys:String x:Key="About.Tech.Title">技術スタック:</sys:String>
+    <sys:String x:Key="About.Tech.Wpf">- WPF (.NET 8.0)</sys:String>
+    <sys:String x:Key="About.Tech.Prism">- Prism フレームワーク</sys:String>
+    <sys:String x:Key="About.Tech.Material">- Material Design in XAML</sys:String>
+    <sys:String x:Key="About.Tech.Mvvm">- MVVM パターン</sys:String>
+    <sys:String x:Key="About.Button.Project">プロジェクトページを開く</sys:String>
+
+    <sys:String x:Key="Home.Heatmap.Title">今月の利用ヒートマップ</sys:String>
+    <sys:String x:Key="Home.Heatmap.Empty">今月の操作履歴はありません</sys:String>
+    <sys:String x:Key="Home.Trend.Title">最近追加したノート/タスクの推移</sys:String>
+    <sys:String x:Key="Home.Trend.Empty">最近のデータがありません</sys:String>
+    <sys:String x:Key="Home.Upcoming.Title">期限が近いタスク</sys:String>
+    <sys:String x:Key="Home.Upcoming.Subtitle">期限の近い順に表示</sys:String>
+    <sys:String x:Key="Home.Upcoming.Empty">期限が近いタスクはありません</sys:String>
+    <sys:String x:Key="Home.RecentNotes.Title">最近のノート概要</sys:String>
+    <sys:String x:Key="Home.RecentNotes.Subtitle">最近更新した 4 件を表示</sys:String>
+    <sys:String x:Key="Home.RecentNotes.Empty">ノートデータがありません</sys:String>
+    <sys:String x:Key="Home.NoteOverview.Empty">内容がありません</sys:String>
+    <sys:String x:Key="Home.MonthSummary.Empty">今月の利用データがありません</sys:String>
+    <sys:String x:Key="Home.MonthSummary.Format">今月の操作回数: {0}</sys:String>
+    <sys:String x:Key="Home.Due.Today">今日が期限</sys:String>
+    <sys:String x:Key="Home.Due.Tomorrow">明日が期限</sys:String>
+    <sys:String x:Key="Home.Due.InDays">あと {0} 日で期限</sys:String>
+    <sys:String x:Key="Home.WeekLabel.Format">第 {0} 週</sys:String>
+    <sys:String x:Key="Home.Day.Mon">月</sys:String>
+    <sys:String x:Key="Home.Day.Tue">火</sys:String>
+    <sys:String x:Key="Home.Day.Wed">水</sys:String>
+    <sys:String x:Key="Home.Day.Thu">木</sys:String>
+    <sys:String x:Key="Home.Day.Fri">金</sys:String>
+    <sys:String x:Key="Home.Day.Sat">土</sys:String>
+    <sys:String x:Key="Home.Day.Sun">日</sys:String>
+
+    <sys:String x:Key="Task.Menu.Delete">タスクを削除</sys:String>
+    <sys:String x:Key="Task.Due.Prefix">期限: </sys:String>
+    <sys:String x:Key="Task.Tooltip.Favorite">お気に入りタスク</sys:String>
+    <sys:String x:Key="Task.Filter.Title">タスクフィルター</sys:String>
+    <sys:String x:Key="Task.Sort.Title">並び替え</sys:String>
+    <sys:String x:Key="Task.Search.Title">タスク検索</sys:String>
+    <sys:String x:Key="Task.Search.Hint">タイトルまたは説明で検索</sys:String>
+    <sys:String x:Key="Task.Create.Title">タスク作成</sys:String>
+    <sys:String x:Key="Task.Create.Hint">新しいタスク名を入力...</sys:String>
+    <sys:String x:Key="Task.Button.Add">追加</sys:String>
+    <sys:String x:Key="Task.Filter.Pending">未完了</sys:String>
+    <sys:String x:Key="Task.Filter.Completed">完了済み</sys:String>
+    <sys:String x:Key="Task.Filter.Favorites">お気に入り</sys:String>
+    <sys:String x:Key="Task.Sort.DueNearest">期限（近い順）</sys:String>
+    <sys:String x:Key="Task.Sort.DueFarthest">期限（遠い順）</sys:String>
+    <sys:String x:Key="Task.Sort.TitleAsc">タイトル（昇順）</sys:String>
+    <sys:String x:Key="Task.Sort.TitleDesc">タイトル（降順）</sys:String>
+    <sys:String x:Key="Task.Sort.CreatedNewest">作成順（新しい順）</sys:String>
+    <sys:String x:Key="Task.Sort.CreatedOldest">作成順（古い順）</sys:String>
+    <sys:String x:Key="Task.Empty.SearchNoMatch">一致するタスクがありません。</sys:String>
+    <sys:String x:Key="Task.Empty.Completed">完了済みタスクはありません。</sys:String>
+    <sys:String x:Key="Task.Empty.Favorites">お気に入りタスクはありません。</sys:String>
+    <sys:String x:Key="Task.Empty.Pending">未完了タスクはありません。</sys:String>
+
+    <sys:String x:Key="TaskDetail.WindowTitle">タスク詳細</sys:String>
+    <sys:String x:Key="TaskDetail.Tooltip.Close">閉じる</sys:String>
+    <sys:String x:Key="TaskDetail.Label.Title">タイトル</sys:String>
+    <sys:String x:Key="TaskDetail.Label.Description">説明</sys:String>
+    <sys:String x:Key="TaskDetail.Label.DueDate">期限日</sys:String>
+    <sys:String x:Key="TaskDetail.Label.Favorite">お気に入りタスク</sys:String>
+    <sys:String x:Key="TaskDetail.Label.Completed">完了としてマーク</sys:String>
+    <sys:String x:Key="TaskDetail.Button.Cancel">キャンセル</sys:String>
+    <sys:String x:Key="TaskDetail.Button.Save">保存</sys:String>
+    <sys:String x:Key="TaskDetail.Validation.TitleRequired">タスク名は必須です。</sys:String>
+    <sys:String x:Key="TaskDetail.Validation.DueRequired">期限日を選択してください。</sys:String>
+    <sys:String x:Key="Common.Dialog.PromptTitle">お知らせ</sys:String>
+
+    <sys:String x:Key="Notes.Context.Rename">名前を変更</sys:String>
+    <sys:String x:Key="Notes.Context.Delete">削除</sys:String>
+    <sys:String x:Key="Notes.Tooltip.NewFolder">新しいフォルダー</sys:String>
+    <sys:String x:Key="Notes.Tooltip.NewFile">新しいファイル</sys:String>
+    <sys:String x:Key="Notes.Tooltip.Delete">削除</sys:String>
+    <sys:String x:Key="Notes.Document.Format">ノート - {0}</sys:String>
+    <sys:String x:Key="Notes.Document.Prefix">ノート - </sys:String>
+    <sys:String x:Key="Notes.Preview.Title">プレビュー</sys:String>
+    <sys:String x:Key="Notes.RootName">ノート</sys:String>
+    <sys:String x:Key="Notes.Default.NoFileSelected">ファイルが選択されていません</sys:String>
+    <sys:String x:Key="Notes.Default.NewFolderBase">新しいフォルダー</sys:String>
+    <sys:String x:Key="Notes.Default.NewNoteBase">新しいノート</sys:String>
+    <sys:String x:Key="Notes.Default.NewNoteTitle">新しいノート</sys:String>
+    <sys:String x:Key="Notes.Default.WelcomeFileName">Welcome.md</sys:String>
+    <sys:String x:Key="Notes.Default.WelcomeContent"># LunaNote ノートへようこそ
+
+- 左側でフォルダー/ファイルを作成します。
+- 右側で Markdown を編集します。
+</sys:String>
+    <sys:String x:Key="Notes.Html.EmptyPreview">プレビューできる内容がありません。</sys:String>
+    <sys:String x:Key="Notes.Rename.TooLong">名前は 200 文字以内にしてください。</sys:String>
+    <sys:String x:Key="Notes.Rename.Title">名前を変更</sys:String>
+    <sys:String x:Key="Notes.Rename.Duplicate">同じ階層に同名のファイルまたはフォルダーが既に存在します。</sys:String>
+    <sys:String x:Key="Notes.Delete.ConfirmTitle">削除確認</sys:String>
+    <sys:String x:Key="Notes.Delete.ConfirmMessageFormat">「{0}」を削除しますか？この項目と子項目は完全に削除されます。</sys:String>
+    <sys:String x:Key="Notes.Delete.ConfirmButton">削除</sys:String>
+
+    <sys:String x:Key="Confirm.WindowTitle">確認</sys:String>
+    <sys:String x:Key="Confirm.Button.Cancel">キャンセル</sys:String>
+    <sys:String x:Key="Confirm.Button.Confirm">確認</sys:String>
+
+    <sys:String x:Key="Auth.Error.UsernameRequired">ユーザー名を入力してください。</sys:String>
+    <sys:String x:Key="Auth.Error.PasswordRequired">パスワードを入力してください。</sys:String>
+    <sys:String x:Key="Auth.Error.UserNotFound">ユーザーが見つかりません。</sys:String>
+    <sys:String x:Key="Auth.Error.PasswordWrong">パスワードが正しくありません。</sys:String>
+    <sys:String x:Key="Auth.Error.UsernameTooShort">ユーザー名は 3 文字以上必要です。</sys:String>
+    <sys:String x:Key="Auth.Error.PasswordTooShort">パスワードは 6 文字以上必要です。</sys:String>
+    <sys:String x:Key="Auth.Error.UsernameExists">ユーザー名は既に存在します。</sys:String>
+</ResourceDictionary>

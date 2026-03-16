@@ -1,0 +1,220 @@
+<UserControl x:Class="LunaNote.Views.SettingsView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:materialDesign="http://materialdesigninxaml.net/winfx/xaml/themes"
+             xmlns:prism="http://prismlibrary.com/"
+             prism:ViewModelLocator.AutoWireViewModel="True">
+    <UserControl.Resources>
+        <Style x:Key="ColorSwatchListBoxStyle" TargetType="ListBox">
+            <Setter Property="BorderThickness" Value="0"/>
+            <Setter Property="Background" Value="Transparent"/>
+            <Setter Property="ScrollViewer.HorizontalScrollBarVisibility" Value="Disabled"/>
+            <Setter Property="ItemsPanel">
+                <Setter.Value>
+                    <ItemsPanelTemplate>
+                        <StackPanel Orientation="Horizontal"/>
+                    </ItemsPanelTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+
+        <Style x:Key="ColorSwatchItemStyle" TargetType="ListBoxItem">
+            <Setter Property="Padding" Value="2"/>
+            <Setter Property="Margin" Value="0,0,10,0"/>
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="ListBoxItem">
+                        <Border x:Name="SwatchBorder"
+                                Background="Transparent"
+                                BorderThickness="2"
+                                BorderBrush="Transparent"
+                                CornerRadius="16"
+                                Padding="{TemplateBinding Padding}">
+                            <ContentPresenter HorizontalAlignment="Center"
+                                              VerticalAlignment="Center"/>
+                        </Border>
+                        <ControlTemplate.Triggers>
+                            <Trigger Property="IsMouseOver" Value="True">
+                                <Setter TargetName="SwatchBorder" Property="BorderBrush" Value="{DynamicResource PrimaryHueLightBrush}"/>
+                            </Trigger>
+                            <Trigger Property="IsSelected" Value="True">
+                                <Setter TargetName="SwatchBorder" Property="BorderBrush" Value="{DynamicResource PrimaryHueMidBrush}"/>
+                            </Trigger>
+                        </ControlTemplate.Triggers>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+    </UserControl.Resources>
+
+    <Grid>
+        <ScrollViewer VerticalScrollBarVisibility="Auto">
+            <StackPanel Margin="40">
+                <TextBlock Text="{DynamicResource Settings.Title}"
+                           FontSize="36"
+                           FontWeight="Bold"
+                           Foreground="{DynamicResource PrimaryHueMidBrush}"
+                           Margin="0,0,0,30"/>
+
+                <materialDesign:Card Padding="20" Margin="0,0,0,20">
+                    <StackPanel>
+                        <TextBlock Text="{DynamicResource Settings.Theme.Title}"
+                                   FontSize="20"
+                                   FontWeight="Bold"
+                                   Margin="0,0,0,20"/>
+
+                        <TextBlock Text="{DynamicResource Settings.Theme.Base}" Margin="0,0,0,5"/>
+                        <StackPanel Orientation="Horizontal" VerticalAlignment="Center">
+                            <TextBlock Text="{DynamicResource Settings.Theme.Light}" VerticalAlignment="Center"/>
+                            <ToggleButton IsChecked="{Binding IsDarkTheme, Mode=TwoWay}"
+                                          Checked="OnThemeToggleChanged"
+                                          Unchecked="OnThemeToggleChanged"
+                                          Margin="10,0"
+                                          Style="{StaticResource MaterialDesignSwitchToggleButton}"
+                                          ToolTip="{DynamicResource Settings.Theme.ToggleTooltip}"/>
+                            <TextBlock Text="{DynamicResource Settings.Theme.Dark}" VerticalAlignment="Center"/>
+                        </StackPanel>
+
+                        <TextBlock Text="{DynamicResource Settings.Theme.PrimaryColor}" Margin="0,20,0,5"/>
+                        <ListBox SelectedIndex="{Binding SelectedPrimaryColorIndex}"
+                                 SelectionChanged="OnPrimaryColorChanged"
+                                 Style="{StaticResource ColorSwatchListBoxStyle}"
+                                 ItemContainerStyle="{StaticResource ColorSwatchItemStyle}">
+                            <ListBoxItem>
+                                <Ellipse Width="22" Height="22" Fill="#A7C7E7" Stroke="{DynamicResource MaterialDesignDivider}" StrokeThickness="1"/>
+                            </ListBoxItem>
+                            <ListBoxItem>
+                                <Ellipse Width="22" Height="22" Fill="#F4C2C2" Stroke="{DynamicResource MaterialDesignDivider}" StrokeThickness="1"/>
+                            </ListBoxItem>
+                            <ListBoxItem>
+                                <Ellipse Width="22" Height="22" Fill="#BDECC8" Stroke="{DynamicResource MaterialDesignDivider}" StrokeThickness="1"/>
+                            </ListBoxItem>
+                            <ListBoxItem>
+                                <Ellipse Width="22" Height="22" Fill="#D7C6F5" Stroke="{DynamicResource MaterialDesignDivider}" StrokeThickness="1"/>
+                            </ListBoxItem>
+                            <ListBoxItem>
+                                <Ellipse Width="22" Height="22" Fill="#FFD3B6" Stroke="{DynamicResource MaterialDesignDivider}" StrokeThickness="1"/>
+                            </ListBoxItem>
+                            <ListBoxItem>
+                                <Ellipse Width="22" Height="22" Fill="#F6EAC2" Stroke="{DynamicResource MaterialDesignDivider}" StrokeThickness="1"/>
+                            </ListBoxItem>
+                        </ListBox>
+
+                        <TextBlock Text="{DynamicResource Settings.Theme.AccentColor}" Margin="0,20,0,5"/>
+                        <ListBox SelectedIndex="{Binding SelectedAccentColorIndex}"
+                                 SelectionChanged="OnAccentColorChanged"
+                                 Style="{StaticResource ColorSwatchListBoxStyle}"
+                                 ItemContainerStyle="{StaticResource ColorSwatchItemStyle}">
+                            <ListBoxItem>
+                                <Ellipse Width="22" Height="22" Fill="#B5EAD7" Stroke="{DynamicResource MaterialDesignDivider}" StrokeThickness="1"/>
+                            </ListBoxItem>
+                            <ListBoxItem>
+                                <Ellipse Width="22" Height="22" Fill="#FFB7C5" Stroke="{DynamicResource MaterialDesignDivider}" StrokeThickness="1"/>
+                            </ListBoxItem>
+                            <ListBoxItem>
+                                <Ellipse Width="22" Height="22" Fill="#C7B8EA" Stroke="{DynamicResource MaterialDesignDivider}" StrokeThickness="1"/>
+                            </ListBoxItem>
+                            <ListBoxItem>
+                                <Ellipse Width="22" Height="22" Fill="#FFF1B6" Stroke="{DynamicResource MaterialDesignDivider}" StrokeThickness="1"/>
+                            </ListBoxItem>
+                            <ListBoxItem>
+                                <Ellipse Width="22" Height="22" Fill="#C9D6DF" Stroke="{DynamicResource MaterialDesignDivider}" StrokeThickness="1"/>
+                            </ListBoxItem>
+                        </ListBox>
+                    </StackPanel>
+                </materialDesign:Card>
+
+                <materialDesign:Card Padding="20" Margin="0,0,0,20">
+                    <StackPanel>
+                        <TextBlock Text="{DynamicResource Settings.Display.Title}" FontSize="20" FontWeight="Bold" Margin="0,0,0,20"/>
+
+                        <TextBlock Text="{DynamicResource Settings.Display.GlobalFont}" Margin="0,0,0,5"/>
+                        <Slider Value="{Binding FontSize}"
+                                Minimum="10"
+                                Maximum="28"
+                                Style="{StaticResource MaterialDesignSlider}"
+                                TickFrequency="1"
+                                IsSnapToTickEnabled="True"
+                                TickPlacement="BottomRight"/>
+                        <TextBlock Text="{Binding FontSizeDisplayText}"
+                                   HorizontalAlignment="Center"
+                                   Margin="0,10,0,0"/>
+
+                        <Separator Margin="0,14,0,14"/>
+
+                        <TextBlock Text="{DynamicResource Settings.Display.FileTreeFont}" Margin="0,0,0,5"/>
+                        <Slider Value="{Binding NotesFileManagerFontSize}"
+                                Minimum="10"
+                                Maximum="28"
+                                Style="{StaticResource MaterialDesignSlider}"
+                                TickFrequency="1"
+                                IsSnapToTickEnabled="True"
+                                TickPlacement="BottomRight"/>
+                        <TextBlock Text="{Binding NotesFileManagerFontSizeDisplayText}"
+                                   HorizontalAlignment="Center"
+                                   Margin="0,10,0,0"/>
+
+                        <Separator Margin="0,14,0,14"/>
+
+                        <TextBlock Text="{DynamicResource Settings.Display.EditorFont}" Margin="0,0,0,5"/>
+                        <Slider Value="{Binding NotesEditorFontSize}"
+                                Minimum="10"
+                                Maximum="28"
+                                Style="{StaticResource MaterialDesignSlider}"
+                                TickFrequency="1"
+                                IsSnapToTickEnabled="True"
+                                TickPlacement="BottomRight"/>
+                        <TextBlock Text="{Binding NotesEditorFontSizeDisplayText}"
+                                   HorizontalAlignment="Center"
+                                   Margin="0,10,0,0"/>
+
+                        <Separator Margin="0,14,0,14"/>
+
+                        <TextBlock Text="{DynamicResource Settings.Display.PreviewFont}" Margin="0,0,0,5"/>
+                        <Slider Value="{Binding NotesPreviewFontSize}"
+                                Minimum="10"
+                                Maximum="28"
+                                Style="{StaticResource MaterialDesignSlider}"
+                                TickFrequency="1"
+                                IsSnapToTickEnabled="True"
+                                TickPlacement="BottomRight"/>
+                        <TextBlock Text="{Binding NotesPreviewFontSizeDisplayText}"
+                                   HorizontalAlignment="Center"
+                                   Margin="0,10,0,0"/>
+                    </StackPanel>
+                </materialDesign:Card>
+
+                <materialDesign:Card Padding="20" Margin="0,0,0,20">
+                    <StackPanel>
+                        <TextBlock Text="{DynamicResource Settings.Language.Title}"
+                                   FontSize="20"
+                                   FontWeight="Bold"
+                                   Margin="0,0,0,14"/>
+
+                        <TextBlock Text="{DynamicResource Settings.Language.Label}" Margin="0,0,0,6"/>
+                        <ComboBox Style="{StaticResource MaterialDesignComboBox}"
+                                  ItemsSource="{Binding LanguageOptions}"
+                                  DisplayMemberPath="DisplayName"
+                                  SelectedValuePath="Code"
+                                  SelectedValue="{Binding SelectedLanguageCode, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"/>
+                    </StackPanel>
+                </materialDesign:Card>
+
+                <materialDesign:Card Padding="20" Margin="0,0,0,20">
+                    <StackPanel>
+                        <TextBlock Text="{DynamicResource Settings.Account.Title}"
+                                   FontSize="20"
+                                   FontWeight="Bold"
+                                   Margin="0,0,0,14"/>
+
+                        <Button Content="{DynamicResource Settings.Account.Logout}"
+                                Width="120"
+                                HorizontalAlignment="Right"
+                                Style="{StaticResource MaterialDesignOutlinedButton}"
+                                Click="OnLogoutClick"/>
+                    </StackPanel>
+                </materialDesign:Card>
+            </StackPanel>
+        </ScrollViewer>
+    </Grid>
+</UserControl>

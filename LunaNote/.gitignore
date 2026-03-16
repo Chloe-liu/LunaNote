@@ -1,0 +1,18 @@
+# Build output
+bin/
+obj/
+artifacts/
+
+# Local tool/cache home
+.dotnet-home/
+
+# IDE/user files
+.vs/
+*.user
+*.suo
+*.userosscache
+
+# Logs/temp
+*.log
+*.tmp
+*.temp

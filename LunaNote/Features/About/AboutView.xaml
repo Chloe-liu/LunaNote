@@ -1,0 +1,48 @@
+﻿<UserControl x:Class="LunaNote.Views.AboutView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:materialDesign="http://materialdesigninxaml.net/winfx/xaml/themes"
+             xmlns:prism="http://prismlibrary.com/"
+             prism:ViewModelLocator.AutoWireViewModel="True">
+    <Grid>
+        <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center">
+            <materialDesign:PackIcon Kind="Information" Width="120" Height="120"
+                                   Foreground="{DynamicResource PrimaryHueMidBrush}"
+                                   HorizontalAlignment="Center"/>
+
+            <TextBlock Text="{DynamicResource About.Title}" FontSize="36" FontWeight="Bold"
+                      Foreground="{DynamicResource PrimaryHueMidBrush}"
+                      HorizontalAlignment="Center" Margin="0,20,0,30"/>
+
+            <materialDesign:Card Padding="30" Width="500">
+                <StackPanel>
+                    <TextBlock Text="LunaNote" FontSize="24" FontWeight="Bold"
+                              HorizontalAlignment="Center" Margin="0,0,0,10"/>
+
+                    <TextBlock Text="{DynamicResource About.Version}" FontSize="16"
+                              HorizontalAlignment="Center"
+                              Foreground="{DynamicResource MaterialDesignBodyLight}"
+                              Margin="0,0,0,20"/>
+
+                    <TextBlock Text="{DynamicResource About.Description}"
+                              TextWrapping="Wrap" TextAlignment="Center"
+                              Margin="0,0,0,20"/>
+
+                    <Separator Margin="0,10"/>
+
+                    <TextBlock Text="{DynamicResource About.Tech.Title}" FontWeight="Bold"
+                              Margin="0,10,0,5"/>
+                    <TextBlock Text="{DynamicResource About.Tech.Wpf}" Margin="0,2"/>
+                    <TextBlock Text="{DynamicResource About.Tech.Prism}" Margin="0,2"/>
+                    <TextBlock Text="{DynamicResource About.Tech.Material}" Margin="0,2"/>
+                    <TextBlock Text="{DynamicResource About.Tech.Mvvm}" Margin="0,2"/>
+
+                    <Button Content="{DynamicResource About.Button.Project}" Command="{Binding VisitGitHubCommand}"
+                           Style="{StaticResource MaterialDesignRaisedButton}"
+                           HorizontalAlignment="Center" Margin="0,20,0,0"
+                           Width="200" Height="40"/>
+                </StackPanel>
+            </materialDesign:Card>
+        </StackPanel>
+    </Grid>
+</UserControl>

@@ -1,0 +1,158 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:sys="clr-namespace:System;assembly=mscorlib">
+    <sys:String x:Key="Main.Nav.Home">主页</sys:String>
+    <sys:String x:Key="Main.Nav.Tasks">任务</sys:String>
+    <sys:String x:Key="Main.Nav.Notes">笔记</sys:String>
+    <sys:String x:Key="Main.Nav.Settings">设置</sys:String>
+    <sys:String x:Key="Main.Nav.About">关于</sys:String>
+    <sys:String x:Key="Main.Tooltip.Minimize">最小化</sys:String>
+    <sys:String x:Key="Main.Tooltip.MaxRestore">最大化/还原</sys:String>
+    <sys:String x:Key="Main.Tooltip.Close">关闭</sys:String>
+    <sys:String x:Key="Main.Greeting.DefaultUser">用户</sys:String>
+    <sys:String x:Key="Main.Greeting.HelloFormat">Hi, {0}</sys:String>
+
+    <sys:String x:Key="Login.WindowTitle">LunaNote 登录</sys:String>
+    <sys:String x:Key="Login.Tooltip.Close">关闭</sys:String>
+    <sys:String x:Key="Login.WelcomeBack">欢迎回来</sys:String>
+    <sys:String x:Key="Login.Hint.Username">用户名</sys:String>
+    <sys:String x:Key="Login.Hint.Password">密码</sys:String>
+    <sys:String x:Key="Login.Button.Login">登录</sys:String>
+    <sys:String x:Key="Login.Button.Register">注册</sys:String>
+
+    <sys:String x:Key="Settings.Title">设置</sys:String>
+    <sys:String x:Key="Settings.Theme.Title">主题设置</sys:String>
+    <sys:String x:Key="Settings.Theme.Base">基础主题</sys:String>
+    <sys:String x:Key="Settings.Theme.Light">浅色</sys:String>
+    <sys:String x:Key="Settings.Theme.Dark">深色</sys:String>
+    <sys:String x:Key="Settings.Theme.ToggleTooltip">切换明暗主题</sys:String>
+    <sys:String x:Key="Settings.Theme.PrimaryColor">主色</sys:String>
+    <sys:String x:Key="Settings.Theme.AccentColor">强调色</sys:String>
+    <sys:String x:Key="Settings.Display.Title">显示设置</sys:String>
+    <sys:String x:Key="Settings.Display.GlobalFont">全局字体大小</sys:String>
+    <sys:String x:Key="Settings.Display.FileTreeFont">文件树字体大小</sys:String>
+    <sys:String x:Key="Settings.Display.EditorFont">编辑器字体大小</sys:String>
+    <sys:String x:Key="Settings.Display.PreviewFont">预览区字体大小</sys:String>
+    <sys:String x:Key="Settings.Display.CurrentSizeFormat">当前大小：{0}</sys:String>
+    <sys:String x:Key="Settings.Language.Title">语言设置</sys:String>
+    <sys:String x:Key="Settings.Language.Label">界面语言</sys:String>
+    <sys:String x:Key="Language.Option.Zh">简体中文</sys:String>
+    <sys:String x:Key="Language.Option.En">英语</sys:String>
+    <sys:String x:Key="Language.Option.Ja">日语</sys:String>
+    <sys:String x:Key="Settings.Account.Title">账号</sys:String>
+    <sys:String x:Key="Settings.Account.Logout">退出登录</sys:String>
+    <sys:String x:Key="Settings.Logout.ConfirmTitle">退出登录</sys:String>
+    <sys:String x:Key="Settings.Logout.ConfirmMessage">确定退出当前账号并返回登录窗口吗？</sys:String>
+    <sys:String x:Key="Settings.Logout.ConfirmButton">退出</sys:String>
+
+    <sys:String x:Key="About.Title">关于本应用</sys:String>
+    <sys:String x:Key="About.Version">版本 1.0.0</sys:String>
+    <sys:String x:Key="About.Description">一个基于 Prism 与 Material Design 的现代化 WPF 应用，采用 MVVM 架构。</sys:String>
+    <sys:String x:Key="About.Tech.Title">技术栈：</sys:String>
+    <sys:String x:Key="About.Tech.Wpf">- WPF (.NET 8.0)</sys:String>
+    <sys:String x:Key="About.Tech.Prism">- Prism 框架</sys:String>
+    <sys:String x:Key="About.Tech.Material">- Material Design in XAML</sys:String>
+    <sys:String x:Key="About.Tech.Mvvm">- MVVM 模式</sys:String>
+    <sys:String x:Key="About.Button.Project">访问项目主页</sys:String>
+
+    <sys:String x:Key="Home.Heatmap.Title">本月使用热力图</sys:String>
+    <sys:String x:Key="Home.Heatmap.Empty">本月暂无操作记录</sys:String>
+    <sys:String x:Key="Home.Trend.Title">近期新增笔记/任务趋势</sys:String>
+    <sys:String x:Key="Home.Trend.Empty">暂无近期数据</sys:String>
+    <sys:String x:Key="Home.Upcoming.Title">最近即将到期任务</sys:String>
+    <sys:String x:Key="Home.Upcoming.Subtitle">按到期时间从近到远排序</sys:String>
+    <sys:String x:Key="Home.Upcoming.Empty">暂无即将到期任务</sys:String>
+    <sys:String x:Key="Home.RecentNotes.Title">最近笔记概览</sys:String>
+    <sys:String x:Key="Home.RecentNotes.Subtitle">显示最近更新的 4 条笔记</sys:String>
+    <sys:String x:Key="Home.RecentNotes.Empty">暂无笔记数据</sys:String>
+    <sys:String x:Key="Home.NoteOverview.Empty">暂无内容</sys:String>
+    <sys:String x:Key="Home.MonthSummary.Empty">本月暂无使用数据</sys:String>
+    <sys:String x:Key="Home.MonthSummary.Format">本月累计操作：{0}</sys:String>
+    <sys:String x:Key="Home.Due.Today">今天到期</sys:String>
+    <sys:String x:Key="Home.Due.Tomorrow">明天到期</sys:String>
+    <sys:String x:Key="Home.Due.InDays">{0} 天后到期</sys:String>
+    <sys:String x:Key="Home.WeekLabel.Format">第 {0} 周</sys:String>
+    <sys:String x:Key="Home.Day.Mon">一</sys:String>
+    <sys:String x:Key="Home.Day.Tue">二</sys:String>
+    <sys:String x:Key="Home.Day.Wed">三</sys:String>
+    <sys:String x:Key="Home.Day.Thu">四</sys:String>
+    <sys:String x:Key="Home.Day.Fri">五</sys:String>
+    <sys:String x:Key="Home.Day.Sat">六</sys:String>
+    <sys:String x:Key="Home.Day.Sun">日</sys:String>
+
+    <sys:String x:Key="Task.Menu.Delete">删除任务</sys:String>
+    <sys:String x:Key="Task.Due.Prefix">到期：</sys:String>
+    <sys:String x:Key="Task.Tooltip.Favorite">收藏任务</sys:String>
+    <sys:String x:Key="Task.Filter.Title">任务筛选</sys:String>
+    <sys:String x:Key="Task.Sort.Title">排序方式</sys:String>
+    <sys:String x:Key="Task.Search.Title">任务搜索</sys:String>
+    <sys:String x:Key="Task.Search.Hint">按标题或描述搜索</sys:String>
+    <sys:String x:Key="Task.Create.Title">新建任务</sys:String>
+    <sys:String x:Key="Task.Create.Hint">输入新任务标题...</sys:String>
+    <sys:String x:Key="Task.Button.Add">添加</sys:String>
+    <sys:String x:Key="Task.Filter.Pending">未完成</sys:String>
+    <sys:String x:Key="Task.Filter.Completed">已完成</sys:String>
+    <sys:String x:Key="Task.Filter.Favorites">已收藏</sys:String>
+    <sys:String x:Key="Task.Sort.DueNearest">到期时间（近到远）</sys:String>
+    <sys:String x:Key="Task.Sort.DueFarthest">到期时间（远到近）</sys:String>
+    <sys:String x:Key="Task.Sort.TitleAsc">标题（A-Z）</sys:String>
+    <sys:String x:Key="Task.Sort.TitleDesc">标题（Z-A）</sys:String>
+    <sys:String x:Key="Task.Sort.CreatedNewest">创建时间（新到旧）</sys:String>
+    <sys:String x:Key="Task.Sort.CreatedOldest">创建时间（旧到新）</sys:String>
+    <sys:String x:Key="Task.Empty.SearchNoMatch">没有匹配的任务。</sys:String>
+    <sys:String x:Key="Task.Empty.Completed">暂无已完成任务。</sys:String>
+    <sys:String x:Key="Task.Empty.Favorites">暂无收藏任务。</sys:String>
+    <sys:String x:Key="Task.Empty.Pending">暂无未完成任务。</sys:String>
+
+    <sys:String x:Key="TaskDetail.WindowTitle">任务详情</sys:String>
+    <sys:String x:Key="TaskDetail.Tooltip.Close">关闭</sys:String>
+    <sys:String x:Key="TaskDetail.Label.Title">标题</sys:String>
+    <sys:String x:Key="TaskDetail.Label.Description">描述</sys:String>
+    <sys:String x:Key="TaskDetail.Label.DueDate">到期时间</sys:String>
+    <sys:String x:Key="TaskDetail.Label.Favorite">收藏任务</sys:String>
+    <sys:String x:Key="TaskDetail.Label.Completed">标记为已完成</sys:String>
+    <sys:String x:Key="TaskDetail.Button.Cancel">取消</sys:String>
+    <sys:String x:Key="TaskDetail.Button.Save">保存</sys:String>
+    <sys:String x:Key="TaskDetail.Validation.TitleRequired">任务标题不能为空。</sys:String>
+    <sys:String x:Key="TaskDetail.Validation.DueRequired">请选择到期时间。</sys:String>
+    <sys:String x:Key="Common.Dialog.PromptTitle">提示</sys:String>
+
+    <sys:String x:Key="Notes.Context.Rename">重命名</sys:String>
+    <sys:String x:Key="Notes.Context.Delete">删除</sys:String>
+    <sys:String x:Key="Notes.Tooltip.NewFolder">新建文件夹</sys:String>
+    <sys:String x:Key="Notes.Tooltip.NewFile">新建文件</sys:String>
+    <sys:String x:Key="Notes.Tooltip.Delete">删除</sys:String>
+    <sys:String x:Key="Notes.Document.Format">笔记 - {0}</sys:String>
+    <sys:String x:Key="Notes.Document.Prefix">笔记 - </sys:String>
+    <sys:String x:Key="Notes.Preview.Title">预览</sys:String>
+    <sys:String x:Key="Notes.RootName">笔记</sys:String>
+    <sys:String x:Key="Notes.Default.NoFileSelected">未选择文件</sys:String>
+    <sys:String x:Key="Notes.Default.NewFolderBase">新建文件夹</sys:String>
+    <sys:String x:Key="Notes.Default.NewNoteBase">新建笔记</sys:String>
+    <sys:String x:Key="Notes.Default.NewNoteTitle">新建笔记</sys:String>
+    <sys:String x:Key="Notes.Default.WelcomeFileName">欢迎使用.md</sys:String>
+    <sys:String x:Key="Notes.Default.WelcomeContent"># 欢迎使用 LunaNote 笔记
+
+- 在左侧创建文件夹或笔记。
+- 在右侧编辑 Markdown 内容。
+</sys:String>
+    <sys:String x:Key="Notes.Html.EmptyPreview">暂无可预览内容。</sys:String>
+    <sys:String x:Key="Notes.Rename.TooLong">名称长度不能超过 200 个字符。</sys:String>
+    <sys:String x:Key="Notes.Rename.Title">重命名</sys:String>
+    <sys:String x:Key="Notes.Rename.Duplicate">同级目录下已存在同名文件或文件夹。</sys:String>
+    <sys:String x:Key="Notes.Delete.ConfirmTitle">删除确认</sys:String>
+    <sys:String x:Key="Notes.Delete.ConfirmMessageFormat">确定删除“{0}”吗？该项及其所有子项将被永久删除。</sys:String>
+    <sys:String x:Key="Notes.Delete.ConfirmButton">删除</sys:String>
+
+    <sys:String x:Key="Confirm.WindowTitle">确认</sys:String>
+    <sys:String x:Key="Confirm.Button.Cancel">取消</sys:String>
+    <sys:String x:Key="Confirm.Button.Confirm">确定</sys:String>
+
+    <sys:String x:Key="Auth.Error.UsernameRequired">请输入用户名。</sys:String>
+    <sys:String x:Key="Auth.Error.PasswordRequired">请输入密码。</sys:String>
+    <sys:String x:Key="Auth.Error.UserNotFound">用户不存在。</sys:String>
+    <sys:String x:Key="Auth.Error.PasswordWrong">密码错误。</sys:String>
+    <sys:String x:Key="Auth.Error.UsernameTooShort">用户名至少需要 3 个字符。</sys:String>
+    <sys:String x:Key="Auth.Error.PasswordTooShort">密码至少需要 6 个字符。</sys:String>
+    <sys:String x:Key="Auth.Error.UsernameExists">用户名已存在。</sys:String>
+</ResourceDictionary>
